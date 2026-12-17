@@ -5,5 +5,5 @@ plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
 source $ZSH/oh-my-zsh.sh
 
 # personal confing
-neofetch
+fastfetch
 export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$HOME/.juliaup/bin:$PATH

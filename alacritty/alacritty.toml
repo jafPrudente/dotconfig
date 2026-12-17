@@ -51,5 +51,5 @@ semantic_escape_chars = ",│`|:\"' ()[]{}<>\t"
 opacity = 0.75
 
 [window.dimensions]
-columns = 80
+columns = 90
 lines = 25
