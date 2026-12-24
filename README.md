@@ -17,10 +17,10 @@
    - python3-pip
    - gnuplot
    - gfortran
-3. Instalar una nerdfont (se guardan en `/usr/share/fonts`).
+3. Instalar una [NerdFont](https://www.nerdfonts.com/font-downloads) (se guardan en `/usr/share/fonts`).
 4. Instalar la fuente [Garamontio](https://codeberg.org/m-casanova/Garamontio)
 5. Con pip instalar:
-   - jupyter
+   - jupyterlab
    - matplotlib
    - numpy
    - pandas
@@ -30,6 +30,6 @@
 8. Instalar spotify (con snap).
 9. Instalar texlive-full, texstudio y klatexformula (todo con apt).
 10. Instalar zsh (con apt), hacerla terminal por defecto y después instalar oh-my-zsh. Descargar los plugins (ambos de zsh-users):
-    - zsh-autosuggestions
-    - zsh-syntax-highlighting
+    - [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions/blob/master/INSTALL.md)
+    - [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting/blob/master/INSTALL.md)
 11. Agregar los archivos de configuración necesarios.
